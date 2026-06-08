@@ -3,7 +3,7 @@
 ## Overview
 
 This project takes a simple HTML user profile card and converts it into a React functional component using JSX. The original Vite + TypeScript starter was converted into a React application.
-
+https://youtu.be/R69_kWKwYq4
 ## What Was Done
 
 1. **Installed React dependencies** — added `react`, `react-dom`, their TypeScript types, and `@vitejs/plugin-react`.
